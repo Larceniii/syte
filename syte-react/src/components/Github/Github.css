@@ -1,0 +1,27 @@
+.profile-repos {
+  list-style: none;
+  margin: 0;
+  background: #fff;
+}
+
+.profile-repos li {
+  padding: 10px 15px;
+  border-bottom: 1px solid #C2C2C2;
+}
+
+.profile-repo-name {
+  border-bottom: 0;
+  font-weight: 500;
+}
+
+.profile-repo-name:hover {
+  border-bottom: 0;
+}
+
+.profile-repo-text {
+  color: #777;
+  margin: 0;
+  padding: 5px 0;
+  font-size: 13px;
+  line-height: 18px;
+}

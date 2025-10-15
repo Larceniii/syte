@@ -1,0 +1,100 @@
+.profile-stackoverflow {
+  margin-top: 20px;
+}
+
+.profile-stackoverflow .profile-info {
+  position: relative;
+  padding: 15px;
+  background: #fff;
+}
+
+.profile-stackoverflow .profile-avatar {
+  display: inline-block;
+  float: left;
+  border-bottom: 0;
+}
+
+.profile-stackoverflow .profile-avatar img {
+  height: 52px;
+  width: 52px;
+  border: 2px solid #f48024;
+}
+
+.profile-stackoverflow .profile-name {
+  display: block;
+  float: left;
+  margin: 0 0 10px 10px;
+}
+
+.profile-stackoverflow .profile-name h2 {
+  font-size: 22px;
+  line-height: 30px;
+}
+
+.profile-stackoverflow .profile-name h2 a {
+  font-weight: 500;
+  color: #404040;
+  border-bottom: 0;
+}
+
+.profile-stackoverflow .profile-name h3 {
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.profile-stackoverflow .profile-name h3 a {
+  color: #777;
+  border-bottom: 0;
+}
+
+.profile-stackoverflow .profile-name h2 a:hover, .profile-stackoverflow .profile-name h3 a:hover {
+  color: #f48024;
+}
+
+.profile-stackoverflow .profile-description {
+  clear: left;
+  font-size: 13px;
+  line-height: 18px;
+  font-style: italic;
+  color: #777;
+  margin: 0;
+  padding: 5px 0;
+}
+
+.profile-stackoverflow .profile-stats {
+  margin: 0;
+  list-style: none;
+  overflow: hidden;
+  border-top: 1px solid #C2C2C2;
+  border-bottom: 1px solid #C2C2C2;
+  background: #fff;
+}
+
+.profile-stackoverflow .profile-stats li {
+  display: inline;
+}
+
+.profile-stackoverflow .profile-stats li span {
+  float: left;
+  padding: 7px 15px;
+  color: #777;
+  font-size: 10px;
+  line-height: 16px;
+  text-transform: uppercase;
+  border-left: 1px solid #C2C2C2;
+  border-bottom: 0;
+}
+
+.profile-stackoverflow .profile-stats li strong {
+  display: block;
+  color: #404040;
+  font-size: 14px;
+}
+
+.profile-stackoverflow .profile-stats li a:hover, .profile-stackoverflow .profile-stats li a:hover strong {
+  color: #f48024;
+}
+
+.profile-stackoverflow .profile-stats li:first-child span {
+  border-left: 0;
+}
